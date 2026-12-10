@@ -1,0 +1,1 @@
+"""Storefront session example package."""
